@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="1100.0" stylesheets="@../css/styles1.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.grh.controller.ManagerController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" />
+      <BorderPane prefHeight="200.0" prefWidth="200.0">
+         <top>
+            <AnchorPane prefHeight="38.0" prefWidth="1100.0" styleClass="white-bg" stylesheets="@../css/styles1.css" BorderPane.alignment="CENTER">
+               <children>
+                  <AnchorPane prefHeight="38.0" prefWidth="204.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="896.0" AnchorPane.topAnchor="0.0">
+                     <children>
+                        <Label alignment="CENTER" layoutY="-0.6666666666666666" prefHeight="39.0" prefWidth="203.0" styleClass="bg-color-1" text="Gestion Des resources Humaines" textFill="WHITE" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="-1.0">
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                  <Circle fill="DODGERBLUE" layoutX="1015.0" layoutY="19.0" radius="12.0" stroke="BLACK" strokeType="INSIDE" AnchorPane.rightAnchor="73.0" />
+                  <Label layoutX="1038.0" layoutY="10.0" text="Active" AnchorPane.rightAnchor="29.333333333333336" />
+                  <Circle fill="#9fff1f" layoutX="1085.0" layoutY="20.0" radius="5.0" stroke="BLACK" strokeType="INSIDE" AnchorPane.rightAnchor="10.0" />
+                  <Label layoutX="825.0" layoutY="10.0" prefHeight="17.0" prefWidth="55.0" text="Bievenue:" AnchorPane.rightAnchor="219.66666666666666" AnchorPane.topAnchor="10.0" />
+                  <Label fx:id="top_username" layoutX="890.0" layoutY="10.0" prefHeight="17.0" prefWidth="103.0" text="Tidiane" AnchorPane.rightAnchor="106.66666666666667">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font></Label>
+                  <Label fx:id="date_time" alignment="CENTER_RIGHT" layoutX="651.0" layoutY="10.0" prefHeight="17.0" prefWidth="163.0" text="JJ/MM/AA" AnchorPane.bottomAnchor="10.666666666666668" AnchorPane.rightAnchor="285.66666666666663" AnchorPane.topAnchor="10.0" />
+                  <Label layoutX="227.0" layoutY="11.0" prefHeight="17.0" prefWidth="203.0" styleClass="header-1" stylesheets="@../css/styles1.css" text="Dasboart Form" AnchorPane.bottomAnchor="10.666666666666664" AnchorPane.topAnchor="10.0">
+                     <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                     </font></Label>
+               </children>
+            </AnchorPane>
+         </top>
+         <left>
+            <AnchorPane prefHeight="200.0" prefWidth="200.0" styleClass="bg-color-1" stylesheets="@../css/styles1.css" BorderPane.alignment="CENTER">
+               <children>
+                  <ImageView fitHeight="86.0" fitWidth="117.0" layoutX="57.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../image/utilisateur.png" />
+                     </image>
+                     <effect>
+                        <ColorAdjust brightness="1.0" />
+                     </effect>
+                  </ImageView>
+                  <Label layoutX="47.0" layoutY="114.0" text="Manager Id:" textFill="WHITE" />
+                  <Label fx:id="id_username" layoutX="128.0" layoutY="114.0" text="1" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="47.0" layoutY="131.0" text="Username:" textFill="WHITE" />
+                  <Label fx:id="nav_username" layoutX="115.0" layoutY="131.0" text="Tidiane" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Line endX="100.0" layoutX="103.0" layoutY="161.0" startX="-100.0" />
+                  <Label layoutX="14.0" layoutY="174.0" text="Caracteristiques" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnemp" layoutX="17.0" layoutY="218.0" mnemonicParsing="false" onAction="#swithForm" prefHeight="25.0" prefWidth="165.0" styleClass="btn-1" text="Gestion Employes" />
+                  <Button fx:id="btntache" layoutX="17.0" layoutY="280.0" mnemonicParsing="false" onAction="#swithForm" prefHeight="25.0" prefWidth="165.0" styleClass="btn-1" text="Gestion Taches" />
+                  <Button fx:id="btndep" layoutX="17.0" layoutY="346.0" mnemonicParsing="false" onAction="#swithForm" prefHeight="25.0" prefWidth="165.0" styleClass="btn-1" text="Informations Departement" />
+                  <Button fx:id="btndeconnexion" layoutX="44.0" layoutY="406.0" mnemonicParsing="false" onAction="#Deconnexion" prefHeight="25.0" prefWidth="112.0" text="Deconnexion" textFill="#ef0000">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+         </left>
+         <center>
+            <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+               <children>
+                  <AnchorPane layoutX="136.0" layoutY="49.0" prefHeight="462.0" prefWidth="896.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                     <children>
+                        <AnchorPane fx:id="formemp" layoutX="13.0" layoutY="31.0" prefHeight="395.0" prefWidth="877.0" stylesheets="@../css/styles1.css" visible="false" AnchorPane.bottomAnchor="35.33333333333337" AnchorPane.leftAnchor="13.333333333333258" AnchorPane.rightAnchor="5.666666666666629" AnchorPane.topAnchor="31.0">
+                           <styleClass>
+                              <String fx:value="white-bg" />
+                              <String fx:value="shadow" />
+                              <String fx:value="radius" />
+                           </styleClass>
+                           <children>
+                              <TableView fx:id="tblemp" layoutX="269.0" layoutY="37.0" prefHeight="249.0" prefWidth="593.0">
+                                <columns>
+                                  <TableColumn fx:id="idemp" prefWidth="44.66650390625" text="Id" />
+                                  <TableColumn fx:id="nomemp" prefWidth="119.3333740234375" text="Nom_Complet" />
+                                    <TableColumn fx:id="tblposte" prefWidth="104.0" text="Poste" />
+                                    <TableColumn fx:id="tbldateEm" prefWidth="105.33331298828125" text="Date_Embauche" />
+                                    <TableColumn fx:id="tblsal" prefWidth="100.00006103515625" text="Salaire" />
+                                    <TableColumn fx:id="depemp" prefWidth="119.99993896484375" text="Departements" />
+                                </columns>
+                              </TableView>
+                              <TextField fx:id="txtnom" layoutX="25.0" layoutY="50.0" prefHeight="25.0" prefWidth="199.0" promptText="Nom Complet" />
+                              <TextField fx:id="txtposte" layoutX="25.0" layoutY="99.0" prefHeight="25.0" prefWidth="199.0" promptText="Poste" />
+                              <TextField fx:id="txtdate" layoutX="25.0" layoutY="149.0" prefHeight="25.0" prefWidth="199.0" promptText="Date D'embauche" />
+                              <TextField fx:id="txtsal" layoutX="25.0" layoutY="198.0" prefHeight="25.0" prefWidth="199.0" promptText="Salaire" />
+                              <ComboBox layoutX="25.0" layoutY="248.0" prefHeight="25.0" prefWidth="199.0" promptText="departements" />
+                              <Button fx:id="btnajoutemp" layoutX="8.0" layoutY="286.0" mnemonicParsing="false" onAction="#AjoutEmploye" prefHeight="28.0" prefWidth="72.0" styleClass="btn-1" stylesheets="@../css/styles.css" text="Ajouter" />
+                              <Button fx:id="btnsupemp" layoutX="160.0" layoutY="286.0" mnemonicParsing="false" onAction="#SupprimerEmploye" prefHeight="28.0" prefWidth="86.0" styleClass="btn-1" stylesheets="@../css/styles.css" text="Supprimer" />
+                              <Button fx:id="btnmodifemp" layoutX="80.0" layoutY="286.0" mnemonicParsing="false" onAction="#ModifierEmploye" prefHeight="28.0" prefWidth="78.0" styleClass="btn-1" stylesheets="@../css/styles.css" text="Modifier" />
+                              <Label layoutX="14.0" layoutY="8.0" styleClass="header-1" text="Employes du Departements">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane layoutX="125.0" layoutY="98.0" prefHeight="462.0" prefWidth="896.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <children>
+                              <AnchorPane fx:id="formtache" layoutX="11.0" layoutY="14.0" prefHeight="403.0" prefWidth="878.0" visible="false" AnchorPane.bottomAnchor="44.666666666666686" AnchorPane.leftAnchor="10.666666666666629" AnchorPane.rightAnchor="7.0" AnchorPane.topAnchor="14.0">
+                                 <styleClass>
+                                    <String fx:value="white-bg" />
+                                    <String fx:value="shadow" />
+                                    <String fx:value="radius" />
+                                 </styleClass>
+                                 <children>
+                                    <TableView fx:id="tbltache" layoutX="281.0" layoutY="41.0" prefHeight="285.0" prefWidth="591.0">
+                                      <columns>
+                                        <TableColumn fx:id="idtache" prefWidth="47.3333740234375" text="Id" />
+                                        <TableColumn fx:id="titretache" prefWidth="103.33331298828125" text="Titre" />
+                                          <TableColumn fx:id="descriptiontache" prefWidth="104.66668701171875" text="Description" />
+                                          <TableColumn fx:id="datetache" prefWidth="105.33331298828125" text="Date_Limite" />
+                                          <TableColumn fx:id="etattache" prefWidth="100.00006103515625" text="Etat" />
+                                          <TableColumn fx:id="emptache" prefWidth="129.333251953125" text="Employes" />
+                                      </columns>
+                                    </TableView>
+                                    <Label layoutX="21.0" layoutY="5.0" styleClass="header-1" text="Taches de son Departements">
+                                       <font>
+                                          <Font name="System Bold" size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <TextField fx:id="txttitre" layoutX="31.0" layoutY="72.0" prefHeight="25.0" prefWidth="191.0" promptText="Titre" />
+                                    <TextField fx:id="txtdescription" layoutX="31.0" layoutY="117.0" prefHeight="25.0" prefWidth="191.0" promptText="Description" />
+                                    <TextField fx:id="txtdatetache" layoutX="31.0" layoutY="164.0" prefHeight="25.0" prefWidth="191.0" promptText="Date Limite" />
+                                    <TextField fx:id="txtetat" layoutX="31.0" layoutY="212.0" prefHeight="25.0" prefWidth="191.0" promptText="Etat" />
+                                    <ComboBox fx:id="comboxe" layoutX="31.0" layoutY="260.0" prefHeight="25.0" prefWidth="193.0" promptText="Employes" />
+                                    <Button fx:id="btnajouttache" layoutX="14.0" layoutY="298.0" mnemonicParsing="false" onAction="#AjoutTache" prefHeight="28.0" prefWidth="65.0" styleClass="btn-1" stylesheets="@../css/styles.css" text="Ajouter" />
+                                    <Button fx:id="btnmodiftache" layoutX="88.0" layoutY="298.0" mnemonicParsing="false" onAction="#ModifierTache" prefHeight="28.0" prefWidth="72.0" styleClass="btn-1" stylesheets="@../css/styles.css" text="Modifier" />
+                                    <Button fx:id="btnsuptache" layoutX="167.0" layoutY="298.0" mnemonicParsing="false" onAction="#SupprimerTache" styleClass="btn-1" stylesheets="@../css/styles.css" text="Supprimer" />
+                                 </children>
+                              </AnchorPane>
+                              <AnchorPane layoutX="231.0" layoutY="59.0" prefHeight="462.0" prefWidth="896.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                 <children>
+                                    <AnchorPane fx:id="formdep" layoutX="15.333333333333334" layoutY="28.0" prefHeight="289.0" prefWidth="871.0" visible="false" AnchorPane.bottomAnchor="145.0" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="28.0">
+                                       <styleClass>
+                                          <String fx:value="white-bg" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="radius" />
+                                       </styleClass>
+                                       <children>
+                                          <TableView fx:id="tbldep" layoutX="247.0" layoutY="35.0" prefHeight="218.0" prefWidth="375.0">
+                                            <columns>
+                                              <TableColumn fx:id="iddep" prefWidth="75.0" text="Id" />
+                                              <TableColumn fx:id="nomdep" prefWidth="145.3333740234375" text="Nom Du Departement" />
+                                                <TableColumn fx:id="respdep" prefWidth="150.6666259765625" text="Responsable" />
+                                            </columns>
+                                          </TableView>
+                                          <Label layoutX="14.0" layoutY="5.0" styleClass="header-1" text="Listes des Departements">
+                                             <font>
+                                                <Font name="System Bold" size="14.0" />
+                                             </font>
+                                          </Label>
+                                       </children>
+                                    </AnchorPane>
+                                    <AnchorPane layoutX="167.0" layoutY="82.0" prefHeight="462.0" prefWidth="896.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </children></AnchorPane>
+         </center>
+      </BorderPane>
+   </children>
+</StackPane>
